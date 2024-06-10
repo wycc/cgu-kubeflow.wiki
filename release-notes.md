@@ -17,7 +17,7 @@ Manager the sharing status of individual notebook. We can create link which can 
 
 Student can use this function to share the notebook to the TA.
 
-<h2>Notebook template ()</h2>
+<h2>Notebook template (https://github.com/WinterBelieve)</h2>
 
 Create notebook template so that we can create notebok from other notebook and duplicate the home directory from the template.
 
@@ -32,7 +32,7 @@ Move the disk cloning function to another container. In this way, the notebook c
 
 <h2>Windows/Linux VM support</h2>
 
-<h2>Split tensorflow/pytorch the docker image </h2>
+<h2>Split tensorflow/pytorch the docker image(https://github.com/WinterBelieve)</h2>
 
 <h2>Add pytorchjob support</h2>
 
